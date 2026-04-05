@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+}
+
+/* font pixelify */
+
+
+.pixelify-sans-font {
+  font-family: "Pixelify Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.contenitore-gioco {
+    min-height: 100vh;
+    background-color: blueviolet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.griglia {
+    width: 80%;
+    height: 80%;
+}
+
+.row-campo {
+    height: 10%;
+    width: 100%;
+    translate: 2% 0;
+}
+
+.col-campo {
+    border: 1px solid black;
+    height: 100%;
+    background-color: rgb(255, 234, 0);
+    display: flex; /* metto display flex altrimenti z-index non funziona*/
+}
+
+
+
+
+.back-none {
+    background-color: initial;
+}
+
+#bomb-image {
+    width: 80%;
+    height: 80%;
+    translate: 0 10%;
+    z-index: -1;
+}
+
+#morte {
+    width: 80%;
+    height: 80vh;
+    border-bottom: 8px solid rgb(255, 234, 0);
+}
+
+.btn-riprova {
+    background-color: initial;
+    border: 2px solid rgb(255, 234, 0);
+}
+
+
+/* container personalizzato per xs */
+
+@media screen and (max-width: 575px) {
+    .contenitore-gioco {
+        max-width: 350px;
+        margin: 0 auto;
+    }
+}
